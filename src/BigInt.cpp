@@ -1,4 +1,4 @@
-#include "../include/bigInt.hpp"
+#include "../include/BigInt.hpp"
 #include "../include/str.h"
 #include <memory>
 #include <cstring>
